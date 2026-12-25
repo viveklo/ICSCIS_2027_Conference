@@ -1,0 +1,5 @@
+opencv-python
+numpy
+pyserial
+# senxor (Meridian Innovation MI48 SDK) - install from the vendor
+# ArducamDepthCamera (Arducam ToF SDK) - install from the vendor
